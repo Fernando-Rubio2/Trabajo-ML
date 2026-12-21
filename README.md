@@ -32,6 +32,8 @@ El notebook está basado en un tutorial oficial de PyTorch. Primero se preparan 
 
 - **Datos:** el archivo `eng-fra.txt`, que contiene las traducciones francés-inglés utilizadas para entrenar y validar el modelo.
 
+Solo se hizo uso de la IA para un problema de nombre de variables con la métrica COMET.
+
 </details>
 <details>
 <summary><strong>Modelo preentrenado opus-mt-fr-en (Fernando) </strong></summary>
@@ -57,3 +59,6 @@ Primero se hace un split train/test del 80% para el entrenamiento. Después se e
 - **Datos:** el archivo `eng-fra.txt`, que contiene las traducciones francés-inglés utilizadas para entrenar y validar el modelo.
 
 </details>
+
+
+En cuanto a la redaccion del informe Pau Bisquert se encargó de escribir la Introducción y Motivación, y los puntos 1,2,3,4,6,7 de la Revisión Bibliográfica, y el 3.1 del Desarrollo. Carme Merli ha escrito la parte 2.5 de la Revisión Bibliográfica, el 3.2 del Desarrollo, las conclusiones, juntar el documento y creación del poster (el texto correspondiente a cada parte del Desarrollo se ha escrito por las personas que han escrito su parte del Desarrollo). Fernando Rubio ha redactado la parte 3.3 del Desarrollo.
