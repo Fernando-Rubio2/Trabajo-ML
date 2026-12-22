@@ -61,6 +61,29 @@ Primero se hace un split train/test del 80% para el entrenamiento. Después se e
 </details>
 
 <details>
+<summary><strong>Modelo estadístico de n-gramas (Pau)</strong></summary>
+
+<br>
+
+Este modelo de traducción lo ha elaborado Pau. No usa redes neuronales, sino métodos estadísticos clásicos: una tabla de frases propone traducciones de fragmentos del francés, un modelo de lenguaje de 4-gramas valora si suenan naturales en inglés y un decodificador (*beam search*) elige la mejor combinación.
+
+#### ¿Qué hace el notebook?
+
+Primero se limpian los datos y se dividen en 90% para entrenamiento, 5% para validación y 5% para test, sin que ninguna frase francesa se repita entre conjuntos. Luego se entrena el modelo de lenguaje y se alinean las palabras de ambos idiomas con IBM Modelo 1 para construir la tabla de frases. Por último, se mide en validación cuánto aporta el modelo de lenguaje y se evalúa el traductor sobre el conjunto de test con BLEU, chrF, TER y COMET.
+
+#### Requisitos y librerías
+
+- **Librerías**:
+  - `torch` (solo para calcular COMET)
+  - `sacrebleu`
+  - `unbabel-comet`
+  - `matplotlib`
+
+- **Datos:** el archivo `eng-fra.txt`, que contiene las traducciones francés-inglés utilizadas para entrenar y evaluar el modelo.
+
+</details>
+
+<details>
 <summary><strong>Documentos</strong></summary>
 En cuanto a la redaccion del informe Pau Bisquert se encargó de escribir la Introducción y Motivación, y los puntos 1,2,3,4,6,7 de la Revisión Bibliográfica, y el 3.1 del Desarrollo. Carme Merli ha escrito la parte 2.5 de la Revisión Bibliográfica, el 3.2 del Desarrollo, las conclusiones, juntar el documento y creación del poster (el texto correspondiente a cada parte del Desarrollo se ha escrito por las personas que han escrito su parte del Desarrollo). Fernando Rubio ha redactado la parte 3.3 del Desarrollo, creado el repositorio y ha escrito las instrucciones de funcionamiento del código en el mismo.
 
